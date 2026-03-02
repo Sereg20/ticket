@@ -42,10 +42,7 @@ const TicketApp = () => {
   };
 
   const styles = {
-    container: { backgroundColor: '#000', height: '100vh', padding: '10px', color: '#fff', fontFamily: 'sans-serif', position: 'relative' },
-    appHeader: { display: 'flex', alignItems: 'center', marginBottom: '15px', padding: '10px 0' },
-    backBtn: { fontSize: '24px', marginRight: '15px', background: 'none', border: 'none', color: '#fff' },
-    headerTitle: { fontSize: '20px', fontWeight: 'bold' },
+    container: { backgroundColor: '#000', height: '100vh', padding: '20px', color: '#fff', fontFamily: 'sans-serif', position: 'relative' },
     card: { backgroundColor: '#fff', borderRadius: '12px', color: '#333', padding: '0 20px 20px 20px', position: 'relative', overflow: 'hidden' },
     cardTopRed: { backgroundColor: '#00d569', margin: '0 -20px 15px -20px', height: '70px', display: 'flex', alignItems: 'center', justifyContent: 'center' },
     cardTextCenter: { textAlign: 'center', marginTop: '10px' },
@@ -62,7 +59,7 @@ const TicketApp = () => {
     price: { fontSize: '36px' },
     // Уменьшенный стиль для BYN
     currency: { fontSize: '26px'},
-    buyBtn: { position: 'absolute', bottom: '30px', right: '20px', backgroundColor: '#007bff', color: '#fff', border: 'none', padding: '15px 25px', borderRadius: '10px', fontSize: '16px', fontWeight: 'bold', display: 'flex', alignItems: 'center' },
+    buyBtn: { position: 'absolute', bottom: '50px', right: '20px', backgroundColor: '#007bff', color: '#fff', border: 'none', padding: '15px 25px', borderRadius: '10px', fontSize: '16px', fontWeight: 'bold', display: 'flex', alignItems: 'center' },
     modalOverlay: { position: 'fixed', top: 0, left: 0, right: 0, bottom: 0, backgroundColor: 'rgba(0,0,0,0.8)', display: 'flex', alignItems: 'center', justifyContent: 'center', zIndex: 100 },
     modal: { backgroundColor: '#fff', padding: '25px', borderRadius: '12px', color: '#000', textAlign: 'center', width: '85%' },
     input: { padding: '12px', width: '100%', marginBottom: '15px', boxSizing: 'border-box', border: '1px solid #ccc', borderRadius: '8px' }
@@ -92,10 +89,6 @@ const TicketApp = () => {
 
   return (
     <div style={styles.container}>
-      <div style={styles.appHeader}>
-        <button style={styles.backBtn}>&lsaquo;</button>
-        <div style={styles.headerTitle}>Билеты</div>
-      </div>
       
       <div style={styles.card}>
         <div style={styles.cardTopRed}>
