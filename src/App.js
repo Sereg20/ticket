@@ -17,7 +17,7 @@ const TransportIcons = () => (
     display: 'flex', 
     justifyContent: 'center', 
     gap: '12px', 
-    margin: '10px 0'
+    margin: '6px 0'
   }}>
     <img src="/icon1.png" alt="bus" style={{ height: '30px', width: 'auto' }} />
     <img src="/icon2.png" alt="trolley" style={{ height: '30px', width: 'auto' }} />
@@ -44,18 +44,18 @@ const TicketApp = () => {
   const styles = {
     container: { backgroundColor: '#000', height: '100vh', padding: '30px', color: '#fff', fontFamily: 'sans-serif', position: 'relative' },
     card: { backgroundColor: '#fff', borderRadius: '12px', color: '#333', padding: '0 20px 20px 20px', position: 'relative', overflow: 'hidden' },
-    cardTopRed: { backgroundColor: '#00d569', margin: '0 -20px 15px -20px', height: '65px', display: 'flex', alignItems: 'center', justifyContent: 'center' },
+    cardTopRed: { backgroundColor: '#00d569', margin: '0 -20px 15px -20px', height: '60px', display: 'flex', alignItems: 'center', justifyContent: 'center' },
     cardTextCenter: { textAlign: 'center', marginTop: '10px' },
-    minsk: { fontWeight: 'bold', fontSize: '16px' },
+    minsk: { fontSize: '16px' },
     subtext: { fontSize: '12px', color: '#888' },
     qrContainer: { display: 'flex', justifyContent: 'center', scale: 0.9 },
-    routeInfo: { textAlign: 'center', fontSize: '13px', borderBottom: '1px solid #eee', paddingBottom: '15px', lineHeight: '1.4' },
+    routeInfo: { textAlign: 'center', fontSize: '13px', paddingBottom: '15px', lineHeight: '1.4' },
     detailsGrid: { display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '15px', marginTop: '15px' },
     label: { color: '#999', fontSize: '12px', marginBottom: '4px' },
     value: {fontSize: '16px' },
     // Специальный стиль для подчеркнутого номера ТС
     underlinedValue: { fontSize: '16px', textDecoration: 'underline' },
-    priceSection: { textAlign: 'center', marginTop: '20px', borderTop: '1px solid #eee', paddingTop: '15px' },
+    priceSection: { textAlign: 'center', marginTop: '10px', paddingTop: '15px' },
     price: { fontSize: '36px' },
     // Уменьшенный стиль для BYN
     currency: { fontSize: '26px'},
