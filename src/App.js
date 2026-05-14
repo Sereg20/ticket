@@ -17,7 +17,7 @@ const TransportIcons = () => (
     display: 'flex', 
     justifyContent: 'center', 
     gap: '12px', 
-    margin: '15px 0'
+    margin: '10px 0'
   }}>
     <img src="/icon1.png" alt="bus" style={{ height: '30px', width: 'auto' }} />
     <img src="/icon2.png" alt="trolley" style={{ height: '30px', width: 'auto' }} />
@@ -42,13 +42,13 @@ const TicketApp = () => {
   };
 
   const styles = {
-    container: { backgroundColor: '#000', height: '100vh', padding: '20px', color: '#fff', fontFamily: 'sans-serif', position: 'relative' },
+    container: { backgroundColor: '#000', height: '100vh', padding: '30px', color: '#fff', fontFamily: 'sans-serif', position: 'relative' },
     card: { backgroundColor: '#fff', borderRadius: '12px', color: '#333', padding: '0 20px 20px 20px', position: 'relative', overflow: 'hidden' },
-    cardTopRed: { backgroundColor: '#00d569', margin: '0 -20px 15px -20px', height: '70px', display: 'flex', alignItems: 'center', justifyContent: 'center' },
+    cardTopRed: { backgroundColor: '#00d569', margin: '0 -20px 15px -20px', height: '65px', display: 'flex', alignItems: 'center', justifyContent: 'center' },
     cardTextCenter: { textAlign: 'center', marginTop: '10px' },
     minsk: { fontWeight: 'bold', fontSize: '16px' },
     subtext: { fontSize: '12px', color: '#888' },
-    qrContainer: { display: 'flex', justifyContent: 'center', margin: '15px 0' },
+    qrContainer: { display: 'flex', justifyContent: 'center', scale: 0.9 },
     routeInfo: { textAlign: 'center', fontSize: '13px', borderBottom: '1px solid #eee', paddingBottom: '15px', lineHeight: '1.4' },
     detailsGrid: { display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '15px', marginTop: '15px' },
     label: { color: '#999', fontSize: '12px', marginBottom: '4px' },
@@ -59,7 +59,7 @@ const TicketApp = () => {
     price: { fontSize: '36px' },
     // Уменьшенный стиль для BYN
     currency: { fontSize: '26px'},
-    buyBtn: { position: 'absolute', bottom: '50px', right: '20px', backgroundColor: '#007bff', color: '#fff', border: 'none', padding: '15px 25px', borderRadius: '10px', fontSize: '16px', fontWeight: 'bold', display: 'flex', alignItems: 'center' },
+    buyBtn: { position: 'fixed', bottom: '50px', right: '20px', backgroundColor: '#007bff', color: '#fff', border: 'none', padding: '15px 25px', borderRadius: '10px', fontSize: '16px', fontWeight: 'bold', display: 'flex', alignItems: 'center' },
     modalOverlay: { position: 'fixed', top: 0, left: 0, right: 0, bottom: 0, backgroundColor: 'rgba(0,0,0,0.8)', display: 'flex', alignItems: 'center', justifyContent: 'center', zIndex: 100 },
     modal: { backgroundColor: '#fff', padding: '25px', borderRadius: '12px', color: '#000', textAlign: 'center', width: '85%' },
     input: { padding: '12px', width: '100%', marginBottom: '15px', boxSizing: 'border-box', border: '1px solid #ccc', borderRadius: '8px' }
@@ -139,7 +139,7 @@ const TicketApp = () => {
         <div style={styles.priceSection}>
           {/* ЦЕНА И ВАЛЮТА РАЗНОГО РАЗМЕРА */}
           <div style={styles.price}>
-            0,95 <span style={styles.currency}>BYN</span>
+            1.1 <span style={styles.currency}>BYN</span>
           </div>
           <div style={styles.label}>Разовый</div>
         </div>
